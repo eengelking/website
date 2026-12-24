@@ -6,9 +6,11 @@ tags: ["ai", "claude-code", "opencode", "podium", "open-source", "security"]
 draft: false
 ---
 
-Picture an agent that's asked to run a database migration on staging, and runs it straight away. A week earlier, another session learned that a real run held the lock table for 20 minutes and that you do a `--dry-run` first. This one has no way of knowing that. With the brain in Podium v1.8.0, it finds that note and does the dry run.
+Picture an agent that's asked to run a database migration on staging. Without context, the agent runs the database migration straight away. A week earlier, another agent running on a different machine learned that a real run held the lock table for 20 minutes and that a `--dry-run` is needed first. The current agent has no way of knowing that. With the brain and shared memories in Podium v1.8.0, the current agent can find and use a shared memory created by an earlier agent on a different machine and do the dry run.
 
-Until now, Podium let you see what your agents were doing. The brain keeps what they learn. That example is invented, but the forgetting isn't. Agentic harnesses such as Claude Code and OpenCode don't have much to remember with. [Claude Code's own memory](https://code.claude.com/docs/en/memory) lives on the one machine you're working on, and OpenCode 2.2.5 ships with none at all.
+Now stretch that across a team. Say you've worked out how a release gets cut on a project: the steps, the checks and the one thing you never skip. Get it into the project's memory once, and the next time any member's agent is launched in that repository, it can get the updated information right away, regardless of location. Nobody has to explain it again at every desk.
+
+Agentic harnesses such as Claude Code and OpenCode don't have much to remember with. [Claude Code's own memory](https://code.claude.com/docs/en/memory) lives on the one machine you're working on, and OpenCode 2.2.5 ships with none at all. Until now, Podium provided the transparency to let you see what your agents were doing. With the addition of the brain, users can create memories and share them with their entire fleet.
 
 <div class="tldr">
   <p class="tldr-label">TL;DR</p>
