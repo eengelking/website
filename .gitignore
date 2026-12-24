@@ -25,3 +25,4 @@ pnpm-debug.log*
 
 # local scratch space for LinkedIn post drafts, never committed
 linkedin/
+/podium/
