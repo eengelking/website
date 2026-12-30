@@ -19,9 +19,9 @@ That's one of the fixes in this patch release. The bigger reason to update is a 
   </ul>
 </div>
 
-## Update now
+## Please update now
 
-The reporter is the part that removes secrets before anything is sent to your Podium server, and there were line shapes where it missed them. It's published as [GHSA-cm7x-wwvq-7fg5](https://github.com/eengelking/podium/security/advisories/GHSA-cm7x-wwvq-7fg5), medium severity, affecting versions before 1.8.1. Claude Code and OpenCode share that code, so both are affected.
+The Podium Reporter is the part that removes secrets before anything is sent to your Podium server, and there were line shapes where it missed them. It's published as [GHSA-cm7x-wwvq-7fg5](https://github.com/eengelking/podium/security/advisories/GHSA-cm7x-wwvq-7fg5), medium severity, affecting versions before 1.8.1. Claude Code and OpenCode share that code, so both are affected.
 
 Two related changes come with it:
 
@@ -30,7 +30,7 @@ Two related changes come with it:
 
 The secret check is pattern based, so it won't catch every secret. Treat it as a safety net and keep secrets out of your prompts where you can.
 
-## What the wall gets right now
+## What the wall shows correctly now
 
 - The "waiting on shell" fix covers Claude Code and OpenCode, and a subagent starting up no longer clears its parent's waiting state.
 - The context bar on a Claude Code session now counts against the window Claude Code compacts at, not the model's maximum, so it agrees with Claude Code's own meter.
